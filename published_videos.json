@@ -3268,5 +3268,25 @@
             },
             "recycled": false
         }
+    },
+    {
+        "video_name": "Blueberry_and_cucumber_talking_20261026042252.mp4",
+        "metadata": {
+            "title": "Blueberry: Brain Food Upgrade! \ud83e\uded0\ud83e\udde0",
+            "description": "Is your brain feeling a little... fuzzy? Time to pop some blueberries and unlock your inner genius!\n\nThese little powerhouses are packed with anthocyanins and pterostilbene, known for their ability to sharpen memory and defend against cellular stress. Plus, vitamin C and dietary fiber support fantastic eyesight and overall well-being. Make this whole-food nutrition a daily routine for a smarter, healthier you!\n\nWhat's your go-to brain-boosting snack? Tell us! \n\n#fruitytoon #blueberry #healthyeating #nutrition #fruits #animation #cartoon #shorts #reels #foodfacts #brainfood #vitaminc",
+            "subject": "Blueberry",
+            "published_at": "2026-11-29T16:47:48.962777+00:00",
+            "youtube_published_at": "2026-11-29T16:47:48.962777+00:00",
+            "youtube_status": true,
+            "success_flags": {
+                "instagram_reel": false,
+                "instagram_story": false,
+                "facebook_reel": false,
+                "facebook_story": false,
+                "threads": "skipped",
+                "youtube": true
+            },
+            "recycled": true
+        }
     }
 ]
